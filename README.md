@@ -79,3 +79,8 @@ This bounded, nondominated archive is not a certified global Pareto front.
 `run_stats` reports actual NFE, skips, completed iterations, and mechanism
 counters; its complete fields are defined in the source. No separate reporting
 archive or paper-level postprocessing is included.
+
+
+## Research-use permission
+
+The rights holders permit researchers, without charge, to download, run, and modify this code for non-commercial research, including verification and reproduction of the associated study and methodological comparisons. This permission does not grant commercial-use rights or permission to redistribute modified versions. Existing third-party copyright notices and applicable licence terms remain in force. No OSI-approved open-source licence is offered, and no LICENSE file is added.
