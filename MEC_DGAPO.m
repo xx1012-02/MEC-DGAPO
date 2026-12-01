@@ -1,9 +1,7 @@
 function [archive, archive_vals, run_stats] = MEC_DGAPO(fitness_fcn, nvars_size, lb, ub, pop_size, max_iter, repair_fcn, options)
-    % MEC_DGAPO
     % MEC-oriented decomposition-guided artificial protozoa optimizer.
-    % APO dormancy/reproduction/foraging operators are retained, while
-    % Pareto dominance, crowding-aware acceptance, and MEC-aware candidate
-    % generation improve search pressure without random scalar weights.
+    % Integrates APO-style candidate generation, fixed-weight decomposition,
+    % replica guidance, Pareto acceptance, and neighborhood replacement.
 
     if nargin < 7
         repair_fcn = [];
